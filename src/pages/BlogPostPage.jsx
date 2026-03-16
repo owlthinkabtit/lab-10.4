@@ -1,7 +1,20 @@
+import { useParams } from 'react-router-dom';
+import { posts } from '../data'
+
+
 function BlogPostPage() {
+  const { slug } = useParams();
+  const post = post.find(p => p.slug === slug);
+
+  if (!post) {
+    return <h2>Post not found!</h2>
+  }
   return(
-    <div>Blog Post here</div>
-  )
+    <div>
+      <h1>{post.title}</h1>
+      <p>{post.content}</p>
+    </div>
+  );
 }
 
-export default BlogPostPage
+export default BlogPostPage;
