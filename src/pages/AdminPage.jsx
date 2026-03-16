@@ -12,6 +12,7 @@ function AdminPage() {
   return(
     <div>
       <h1>Welcome to the Admin Dashboard</h1>;
+      <p>ADMINS ONLY CUZ THIS IS SECRET!</p>
     </div>
   )
 }
